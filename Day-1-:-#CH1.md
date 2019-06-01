@@ -14,6 +14,7 @@ About PyTorch and this lesson
 * Validation : 
 * Transfer Learning : 
 
+
 ### Setting up a Notebook (Cloud)
 Don't want to Heat up your Machine here are the Solution: 
 
