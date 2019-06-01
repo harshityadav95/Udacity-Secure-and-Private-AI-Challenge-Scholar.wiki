@@ -1,10 +1,10 @@
 Welcome to the Udacity-Secure-and-Private-AI-Challenge-Scholar wiki!
 
-###Projects :
+### Projects :
 * [The OpenMined Project for Secure and Private Ai](https://www.openmined.org)
 
 
-###Resources :  
+### Resources :  
 
 Online Free Courses
 * [Deep Learning and Other Courses by Stanford](https://lagunita.stanford.edu/)  
